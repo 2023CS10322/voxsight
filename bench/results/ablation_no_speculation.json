@@ -1,0 +1,313 @@
+{
+  "machine": "Darwin arm64 arm",
+  "date": "2026-12-12",
+  "summary": {
+    "ttfab": {
+      "n": 13,
+      "mean": 546.5,
+      "p50": 541.1,
+      "p90": 586.4,
+      "p95": 588.4,
+      "min": 509.2,
+      "max": 590.4
+    },
+    "ttfab_scene_change": {
+      "n": 13,
+      "mean": 547.1,
+      "p50": 546.2,
+      "p90": 592.7,
+      "p95": 602.1,
+      "min": 501.9,
+      "max": 609.0
+    },
+    "under_500ms": "0/13",
+    "accuracy": "12/13",
+    "accuracy_scene_change": "12/13",
+    "late_audio_packets": 0,
+    "stages_p50": {
+      "asr_done_ms": 377.2,
+      "llm_first_ms": 414.2,
+      "tts_first_ms": 471.6,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 471.7
+    },
+    "barge_under_150ms": "0/0"
+  },
+  "turns": [
+    {
+      "case": "circle_color",
+      "round": 0,
+      "image": "red_circle",
+      "ttfab_ms": 529.6,
+      "heard": "What color is the circle?",
+      "answer": "Red",
+      "correct": true,
+      "asr_done_ms": 379.1,
+      "llm_first_ms": 422.3,
+      "tts_first_ms": 449.6,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 449.6
+    },
+    {
+      "case": "shape_square",
+      "round": 0,
+      "image": "blue_square",
+      "ttfab_ms": 566.2,
+      "heard": "Vod shaped do you see?",
+      "answer": "No, I do not see a Vod shape.",
+      "correct": false,
+      "asr_done_ms": 377.2,
+      "llm_first_ms": 418.4,
+      "tts_first_ms": 510.9,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 511.7
+    },
+    {
+      "case": "square_color",
+      "round": 0,
+      "image": "blue_square",
+      "ttfab_ms": 520.7,
+      "heard": "What color is this shape?",
+      "answer": "Blue",
+      "correct": true,
+      "asr_done_ms": 382.9,
+      "llm_first_ms": 421.0,
+      "tts_first_ms": 450.4,
+      "commit_ms": 320.1,
+      "server_ttfab_ms": 450.4
+    },
+    {
+      "case": "count",
+      "round": 0,
+      "image": "green_three",
+      "ttfab_ms": 515.0,
+      "heard": "How many circles are there?",
+      "answer": "3",
+      "correct": true,
+      "asr_done_ms": 378.8,
+      "llm_first_ms": 414.2,
+      "tts_first_ms": 451.1,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 451.1
+    },
+    {
+      "case": "word",
+      "round": 0,
+      "image": "stop_word",
+      "ttfab_ms": 510.3,
+      "heard": "What word is written here?",
+      "answer": "Hello.",
+      "correct": true,
+      "asr_done_ms": 372.1,
+      "llm_first_ms": 414.1,
+      "tts_first_ms": 456.7,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 456.7
+    },
+    {
+      "case": "triangle",
+      "round": 0,
+      "image": "yellow_triangle",
+      "ttfab_ms": 590.4,
+      "heard": "What shape is this?",
+      "answer": "The shape is a triangle.",
+      "correct": true,
+      "asr_done_ms": 383.4,
+      "llm_first_ms": 422.5,
+      "tts_first_ms": 508.3,
+      "commit_ms": 320.3,
+      "server_ttfab_ms": 508.4
+    },
+    {
+      "case": "tri_color",
+      "round": 0,
+      "image": "yellow_triangle",
+      "ttfab_ms": 509.2,
+      "heard": "What color is the triangle?",
+      "answer": "Yellow.",
+      "correct": true,
+      "asr_done_ms": 373.4,
+      "llm_first_ms": 407.4,
+      "tts_first_ms": 449.5,
+      "commit_ms": 320.1,
+      "server_ttfab_ms": 449.6
+    },
+    {
+      "case": "number",
+      "round": 0,
+      "image": "number",
+      "ttfab_ms": 521.0,
+      "heard": "What number is shown?",
+      "answer": "42",
+      "correct": true,
+      "asr_done_ms": 376.5,
+      "llm_first_ms": 410.1,
+      "tts_first_ms": 471.6,
+      "commit_ms": 320.3,
+      "server_ttfab_ms": 471.7
+    },
+    {
+      "case": "cats",
+      "round": 0,
+      "image": "cats",
+      "ttfab_ms": 583.9,
+      "heard": "Bought animals are in this picture.",
+      "answer": "The image shows two cats sleeping on a pink couch.",
+      "correct": true,
+      "asr_done_ms": 391.8,
+      "llm_first_ms": 436.7,
+      "tts_first_ms": 528.9,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 529.0
+    },
+    {
+      "case": "sign",
+      "round": 0,
+      "image": "stopsign",
+      "ttfab_ms": 587.0,
+      "heard": "What does the sign say?",
+      "answer": "The sign says \"STOP\".",
+      "correct": true,
+      "asr_done_ms": 371.3,
+      "llm_first_ms": 404.3,
+      "tts_first_ms": 508.8,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 508.8
+    },
+    {
+      "case": "bear",
+      "round": 0,
+      "image": "bear",
+      "ttfab_ms": 564.9,
+      "heard": "Bart animal is this?",
+      "answer": "The bear is a grizzly bear.",
+      "correct": true,
+      "asr_done_ms": 372.3,
+      "llm_first_ms": 413.4,
+      "tts_first_ms": 498.6,
+      "commit_ms": 320.1,
+      "server_ttfab_ms": 498.7
+    },
+    {
+      "case": "living",
+      "round": 0,
+      "image": "living",
+      "ttfab_ms": 541.1,
+      "heard": "What room is this?",
+      "answer": "This is a living room.",
+      "correct": true,
+      "asr_done_ms": 370.8,
+      "llm_first_ms": 411.0,
+      "tts_first_ms": 490.6,
+      "commit_ms": 320.1,
+      "server_ttfab_ms": 490.7
+    },
+    {
+      "case": "sport",
+      "round": 0,
+      "image": "baseball",
+      "ttfab_ms": 565.6,
+      "heard": "Bot sport is being played",
+      "answer": "baseball",
+      "correct": true,
+      "asr_done_ms": 384.2,
+      "llm_first_ms": 426.5,
+      "tts_first_ms": 467.7,
+      "commit_ms": 320.2,
+      "server_ttfab_ms": 467.7
+    }
+  ],
+  "scene_change": [
+    {
+      "case": "circle_color",
+      "ttfab_ms": 534.5,
+      "answer": "Red",
+      "correct": true
+    },
+    {
+      "case": "shape_square",
+      "ttfab_ms": 609.0,
+      "answer": "No, I do not see a Vod shape.",
+      "correct": false
+    },
+    {
+      "case": "square_color",
+      "ttfab_ms": 508.6,
+      "answer": "Blue",
+      "correct": true
+    },
+    {
+      "case": "count",
+      "ttfab_ms": 518.6,
+      "answer": "3",
+      "correct": true
+    },
+    {
+      "case": "word",
+      "ttfab_ms": 501.9,
+      "answer": "Hello.",
+      "correct": true
+    },
+    {
+      "case": "triangle",
+      "ttfab_ms": 569.7,
+      "answer": "The shape is a triangle.",
+      "correct": true
+    },
+    {
+      "case": "tri_color",
+      "ttfab_ms": 512.7,
+      "answer": "Yellow.",
+      "correct": true
+    },
+    {
+      "case": "number",
+      "ttfab_ms": 518.8,
+      "answer": "42",
+      "correct": true
+    },
+    {
+      "case": "cats",
+      "ttfab_ms": 572.2,
+      "answer": "The image shows two cats sleeping on a pink couch.",
+      "correct": true
+    },
+    {
+      "case": "sign",
+      "ttfab_ms": 597.5,
+      "answer": "The sign says \"STOP\".",
+      "correct": true
+    },
+    {
+      "case": "bear",
+      "ttfab_ms": 546.2,
+      "answer": "The bear is a grizzly bear.",
+      "correct": true
+    },
+    {
+      "case": "living",
+      "ttfab_ms": 573.7,
+      "answer": "This is a living room.",
+      "correct": true
+    },
+    {
+      "case": "sport",
+      "ttfab_ms": 548.8,
+      "answer": "baseball",
+      "correct": true
+    }
+  ],
+  "barge_in": [],
+  "conversation": [
+    {
+      "user": "How many circles are there?",
+      "answer": "3",
+      "ttfab_ms": 520.8
+    },
+    {
+      "user": "And what color are they?",
+      "answer": "Green",
+      "ttfab_ms": 491.7
+    }
+  ]
+}

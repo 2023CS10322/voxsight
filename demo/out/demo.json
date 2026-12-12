@@ -1,0 +1,198 @@
+{
+  "camera": [
+    [
+      0.6023114589999998,
+      "red_circle"
+    ],
+    [
+      4.849350667,
+      "green_three"
+    ],
+    [
+      11.018876125,
+      "living"
+    ],
+    [
+      15.367861167000001,
+      "baseball"
+    ],
+    [
+      25.953877875,
+      "stopsign"
+    ]
+  ],
+  "user": [
+    {
+      "t": 2.112804417,
+      "end": 3.444179417,
+      "clip": "circle_color",
+      "text": "What color is the circle?"
+    },
+    {
+      "t": 6.3366296250000005,
+      "end": 7.523879625,
+      "clip": "count",
+      "text": "How many circles are there?"
+    },
+    {
+      "t": 7.904382625,
+      "end": 9.043007625,
+      "clip": "followup",
+      "text": "And what color are they?"
+    },
+    {
+      "t": 12.512972542,
+      "end": 13.362910042,
+      "clip": "living",
+      "text": "What room is this?"
+    },
+    {
+      "t": 16.864685083999998,
+      "end": 20.165060083999997,
+      "clip": "describe",
+      "text": "Please describe everything you can see in this picture, in detail."
+    },
+    {
+      "t": 21.248563959,
+      "end": 22.605188959,
+      "clip": "interrupt",
+      "text": "Stop, wait a second."
+    },
+    {
+      "t": 27.456992708999998,
+      "end": 28.503242709,
+      "clip": "sign",
+      "text": "What does the sign say?"
+    }
+  ],
+  "notes": [
+    {
+      "t": 3.8429025,
+      "text": "TTFAB: first audio 399 ms after you stopped"
+    },
+    {
+      "t": 7.906286833999999,
+      "text": "TTFAB: first audio 382 ms after you stopped"
+    },
+    {
+      "t": 9.410747417,
+      "text": "TTFAB (follow-up uses memory): first audio 368 ms after you stopped"
+    },
+    {
+      "t": 11.018816834,
+      "text": "conversation memory cleared"
+    },
+    {
+      "t": 13.76334375,
+      "text": "TTFAB: first audio 400 ms after you stopped"
+    },
+    {
+      "t": 21.346090667,
+      "text": "BARGE-IN: playback stopped 58 ms after speech onset",
+      "cut": true
+    },
+    {
+      "t": 28.899728375,
+      "text": "TTFAB: first audio 396 ms after you stopped"
+    }
+  ],
+  "interrupt_at": 21.346090667,
+  "answers": [
+    {
+      "t": 3.8422796670000006,
+      "text": "Red",
+      "turn": 1
+    },
+    {
+      "t": 7.905253875,
+      "text": "3",
+      "turn": 2
+    },
+    {
+      "t": 9.409557459,
+      "text": "Green",
+      "turn": 3
+    },
+    {
+      "t": 13.761448084,
+      "text": "This is a living",
+      "turn": 4
+    },
+    {
+      "t": 13.763403834,
+      "text": "room.",
+      "turn": 4
+    },
+    {
+      "t": 20.559011083999998,
+      "text": "The image depicts two",
+      "turn": 5
+    },
+    {
+      "t": 20.760462209,
+      "text": "baseball players engaged in a lively game on a grassy field.",
+      "turn": 5
+    },
+    {
+      "t": 20.901527917,
+      "text": "The player on the left is wearing a white baseball uniform with",
+      "turn": 5
+    },
+    {
+      "t": 21.023887,
+      "text": "a blue cap, while the player on the right is dressed in",
+      "turn": 5
+    },
+    {
+      "t": 21.136655917,
+      "text": "a green baseball uniform with a blue cap.",
+      "turn": 5
+    },
+    {
+      "t": 21.248686125,
+      "text": "Both players are in motion, running towards the right",
+      "turn": 5
+    },
+    {
+      "t": 23.014549874999997,
+      "text": "The image depicts two",
+      "turn": 7
+    },
+    {
+      "t": 23.077986292,
+      "text": "baseball players in action on a field.",
+      "turn": 7
+    },
+    {
+      "t": 23.188776334,
+      "text": "One player, wearing a blue and white uniform,",
+      "turn": 7
+    },
+    {
+      "t": 23.272850041999998,
+      "text": "is in the midst of throwing a pitch.",
+      "turn": 7
+    },
+    {
+      "t": 23.418964833999997,
+      "text": "The other player, dressed in a green and white uniform,",
+      "turn": 7
+    },
+    {
+      "t": 23.484359792,
+      "text": "is running towards the pitcher.",
+      "turn": 7
+    },
+    {
+      "t": 23.650855334,
+      "text": "The background features a lush green field with trees and a",
+      "turn": 7
+    },
+    {
+      "t": 28.897273458999997,
+      "text": "The sign says \"STOP\".",
+      "turn": 8
+    }
+  ],
+  "end": 30.402873084
+}

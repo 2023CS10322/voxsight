@@ -1,0 +1,52 @@
+{
+  "every frame": {
+    "frames": 1260,
+    "encoded": 1260,
+    "compute_saved_pct": 0.0,
+    "events": 70,
+    "retained": 70,
+    "retention_pct": 100.0,
+    "redundant": 1190,
+    "mean_delay_s": 0.0
+  },
+  "1 frame / 2 s": {
+    "frames": 1260,
+    "encoded": 160,
+    "compute_saved_pct": 87.3,
+    "events": 70,
+    "retained": 70,
+    "retention_pct": 100.0,
+    "redundant": 90,
+    "mean_delay_s": 0.43
+  },
+  "1 frame / 5 s": {
+    "frames": 1260,
+    "encoded": 65,
+    "compute_saved_pct": 94.8,
+    "events": 70,
+    "retained": 35,
+    "retention_pct": 50.0,
+    "redundant": 10,
+    "mean_delay_s": 0.43
+  },
+  "mean pixel diff only": {
+    "frames": 1260,
+    "encoded": 47,
+    "compute_saved_pct": 96.3,
+    "events": 70,
+    "retained": 37,
+    "retention_pct": 52.9,
+    "redundant": 10,
+    "mean_delay_s": 0.03
+  },
+  "VoxSight keyframe selector": {
+    "frames": 1260,
+    "encoded": 84,
+    "compute_saved_pct": 93.3,
+    "events": 70,
+    "retained": 70,
+    "retention_pct": 100.0,
+    "redundant": 14,
+    "mean_delay_s": 0.25
+  }
+}

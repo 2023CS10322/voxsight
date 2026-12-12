@@ -1,0 +1,11 @@
+services:
+  vlm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: ["-hf", "ggml-org/SmolVLM2-500M-Video-Instruct-GGUF", "--host", "0.0.0.0", "--port", "8080", "-c", "4096"]
+    volumes: ["llama-cache:/root/.cache"]
+  app:
+    build: .
+    ports: ["8000:8000"]
+    depends_on: [vlm]
+volumes:
+  llama-cache:

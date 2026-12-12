@@ -1,0 +1,10 @@
+# Runtime (works on macOS arm64 and Linux; the MLX backend is macOS-only)
+fastapi
+uvicorn[standard]
+websockets
+numpy
+pillow
+onnxruntime
+sherpa-onnx<1.13
+huggingface_hub
+soundfile

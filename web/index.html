@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxSight</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #0f1216; color: #e8eaed; }
+  header { display: flex; gap: 12px; align-items: center; padding: 12px 20px; border-bottom: 1px solid #262b33; }
+  h1 { font-size: 17px; margin: 0 auto 0 0; }
+  button { font: inherit; padding: 6px 16px; border-radius: 6px; border: 1px solid #3a414c; background: #1b2028; color: inherit; cursor: pointer; }
+  main { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(280px, 1fr); gap: 16px; padding: 16px 20px; }
+  video { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: #000; border-radius: 8px; }
+  .pill { padding: 2px 10px; border-radius: 99px; background: #262b33; font-size: 13px; }
+  .pill.on { background: #1d6f42; }
+  .pill.speaking { background: #2556a8; }
+  .pill.interrupt { background: #a83a25; }
+  #log { height: 52vh; overflow-y: auto; border: 1px solid #262b33; border-radius: 8px; padding: 10px; }
+  .u { color: #9cc3ff; margin-top: 10px; }
+  .a { color: #e8eaed; }
+  .m, .sys { color: #8a929e; font-size: 12px; }
+  .cut { color: #ff9d8a; font-size: 12px; }
+  #hud { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>VoxSight: streaming multimodal voice agent</h1>
+  <span id="status" class="pill">disconnected</span>
+  <button id="start">Start</button>
+  <button id="reset" disabled>Clear memory</button>
+</header>
+<main>
+  <section>
+    <video id="video" autoplay muted playsinline></video>
+    <div id="hud">
+      <span id="mic" class="pill">mic idle</span>
+      <span id="agent" class="pill">agent idle</span>
+      <span id="kf" class="pill">keyframes 0 / 0</span>
+      <span id="ttfab" class="pill">TTFAB –</span>
+      <span id="cut" class="pill">barge-in –</span>
+    </div>
+    <p class="m">Use headphones for the most reliable interruption: browser echo cancellation is on, but speakers can leak into the mic.</p>
+  </section>
+  <section id="log" aria-live="polite"></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

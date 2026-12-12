@@ -1,0 +1,10 @@
+# Apple-silicon local VLM backend. mlx-vlm is installed with --no-deps by setup.sh
+# because it pins scipy>=1.15 (Python>=3.10) although the vision path does not use it.
+mlx==0.29.3
+mlx-lm<0.30
+transformers<5
+scipy<1.14
+opencv-python-headless
+requests
+jinja2
+tqdm

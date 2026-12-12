@@ -1,0 +1,112 @@
+[
+  {
+    "id": "circle_color",
+    "image": "red_circle",
+    "question": "What color is the circle?",
+    "accept": [
+      "red"
+    ]
+  },
+  {
+    "id": "shape_square",
+    "image": "blue_square",
+    "question": "What shape do you see?",
+    "accept": [
+      "square"
+    ]
+  },
+  {
+    "id": "square_color",
+    "image": "blue_square",
+    "question": "What color is this shape?",
+    "accept": [
+      "blue"
+    ]
+  },
+  {
+    "id": "count",
+    "image": "green_three",
+    "question": "How many circles are there?",
+    "accept": [
+      "three",
+      "3"
+    ]
+  },
+  {
+    "id": "word",
+    "image": "stop_word",
+    "question": "What word is written here?",
+    "accept": [
+      "hello"
+    ]
+  },
+  {
+    "id": "triangle",
+    "image": "yellow_triangle",
+    "question": "What shape is this?",
+    "accept": [
+      "triangle"
+    ]
+  },
+  {
+    "id": "tri_color",
+    "image": "yellow_triangle",
+    "question": "What color is the triangle?",
+    "accept": [
+      "yellow",
+      "gold",
+      "orange"
+    ]
+  },
+  {
+    "id": "number",
+    "image": "number",
+    "question": "What number is shown?",
+    "accept": [
+      "42",
+      "forty two",
+      "forty-two"
+    ]
+  },
+  {
+    "id": "cats",
+    "image": "cats",
+    "question": "What animals are in this picture?",
+    "accept": [
+      "cat"
+    ]
+  },
+  {
+    "id": "sign",
+    "image": "stopsign",
+    "question": "What does the sign say?",
+    "accept": [
+      "stop"
+    ]
+  },
+  {
+    "id": "bear",
+    "image": "bear",
+    "question": "What animal is this?",
+    "accept": [
+      "bear"
+    ]
+  },
+  {
+    "id": "living",
+    "image": "living",
+    "question": "What room is this?",
+    "accept": [
+      "living",
+      "dining"
+    ]
+  },
+  {
+    "id": "sport",
+    "image": "baseball",
+    "question": "What sport is being played?",
+    "accept": [
+      "baseball"
+    ]
+  }
+]
