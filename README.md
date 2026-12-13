@@ -5,6 +5,8 @@ in continuously over one WebSocket; the answer streams back as audio chunk by
 chunk. Target: first audio byte in under 500 ms after you stop speaking, and
 playback cancelled in under 150 ms when you interrupt.
 
+Repository: https://github.com/2023CS10322/voxsight. Report: [REPORT.md](REPORT.md). Demo video: [demo/out/demo.mp4](demo/out/demo.mp4).
+
 Everything runs locally (VAD, ASR, vision-language model, TTS). No API keys.
 
 ```

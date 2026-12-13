@@ -1,5 +1,8 @@
 # VoxSight: report
 
+**Code:** https://github.com/2023CS10322/voxsight  (public)  
+**Demo video:** `demo/out/demo.mp4` in the repo, also submitted separately.
+
 A streaming multimodal voice agent. Continuous microphone audio and camera frames
 go in over one WebSocket; a spoken answer streams back chunk by chunk.
 Everything runs locally on an 8 GB Apple M2 laptop (no API keys).
